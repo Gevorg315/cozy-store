@@ -2,7 +2,7 @@ name: Deploy Cozy Store to GitHub Pages
 
 on:
   push:
-    branches: [feature/store-app]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
